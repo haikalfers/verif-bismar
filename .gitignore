@@ -1,0 +1,22 @@
+# Node modules
+backend/node_modules
+frontend/node_modules
+
+# Environment
+backend/.env
+frontend/.env
+
+# Build files
+frontend/.next
+backend/dist
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
